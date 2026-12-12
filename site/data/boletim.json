@@ -1,32 +1,32 @@
 {
-  "atualizado_em": "2026-10-28",
+  "atualizado_em": "2026-12-12",
   "edicoes": [
     {
-      "id": "2026-10-28-exemplo",
-      "data": "2026-10-28",
-      "hora": "18h",
-      "exemplo": true,
-      "gerado_por_ia": false,
-      "manchete": "Consulta do PL da caça segue aberta e o não lidera por pouco",
+      "id": "2026-12-12-manha",
+      "data": "2026-12-12",
+      "hora": "7h",
+      "exemplo": false,
+      "gerado_por_ia": true,
+      "manchete": "Fim da escala 6x1 ganha portaria e indígenas protestam no STF",
       "itens": [
         {
           "tipo": "alerta",
-          "titulo": "PL 3615/2019: vote na consulta",
-          "texto": "O não tem 14.388 votos contra 10.660 do sim (Senado, 28/10, 17h54). A diferença é pequena.",
+          "titulo": "Consulta pública do Estatuto dos Colecionadores e Atiradores",
+          "texto": "O Senado mantém aberta a consulta pública sobre o PL 3615/2019, que trata do Estatuto dos Colecionadores, Atiradores e Caçadores.",
           "url": "https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=137353",
-          "fonte": "e-Cidadania"
-        },
-        {
-          "tipo": "agenda",
-          "titulo": "Posse do novo Congresso em 1º de fevereiro",
-          "texto": "Quem foi eleito em 2026 assume o mandato. É hora de saber quem representa o seu estado.",
-          "url": null,
-          "fonte": null
+          "fonte": "Senado Federal"
         },
         {
           "tipo": "noticia",
-          "titulo": "Espaço para uma notícia do dia",
-          "texto": "Quando o robô estiver ligado, aqui entram as notícias coletadas e revisadas pela equipe, sempre com link para a fonte.",
+          "titulo": "Indígenas realizam ato no STF contra o marco temporal",
+          "texto": "Lideranças indígenas fazem ato em frente ao Supremo Tribunal Federal contra o marco temporal, conforme aponta o Poder360.",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXN4NXY1TlNnOUk5Rk4xb1hPZGNvTW9MR3ZITTVCbFpjQk13aWNvM3J6M1pla3FoRDM5NmNjNDVrNk5FdTZDTnptY1NVS0xxaDY0MURsTERmdjR5eE40dTVjeFNOMFZrTU5jRm9hdThqR0ZUbE5QaEtqMVZBMHNEMW5PcEt0Umg5bFZPbmFaYno2dDgwOUtNVlF4SzgzXzVP?oc=5",
+          "fonte": "Poder360"
+        },
+        {
+          "tipo": "agenda",
+          "titulo": "Posse do novo Congresso",
+          "texto": "A data para a posse do novo Congresso está marcada para 1 de fevereiro de 2027.",
           "url": null,
           "fonte": null
         }
