@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-10-29",
+  "atualizado_em": "2026-12-12",
   "fonte": "API Dados Abertos do Senado Federal",
   "amostra": false,
   "parlamentares": [
@@ -112,15 +112,6 @@
       "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5973"
     },
     {
-      "id": "739",
-      "nome": "Ciro Nogueira",
-      "partido": "PP",
-      "uf": "PI",
-      "email": "sen.cironogueira@senado.leg.br",
-      "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador739.jpg",
-      "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/739"
-    },
-    {
       "id": "6337",
       "nome": "Cleitinho",
       "partido": "REPUBLICANOS",
@@ -191,6 +182,15 @@
       "email": "sen.eduardobraga@senado.leg.br",
       "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg",
       "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4994"
+    },
+    {
+      "id": "5976",
+      "nome": "Eduardo Girão",
+      "partido": "NOVO",
+      "uf": "CE",
+      "email": "sen.eduardogirao@senado.leg.br",
+      "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg",
+      "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5976"
     },
     {
       "id": "3777",
@@ -605,15 +605,6 @@
       "email": "sen.romario@senado.leg.br",
       "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5322.jpg",
       "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5322"
-    },
-    {
-      "id": "5974",
-      "nome": "Sargento Reginauro",
-      "partido": "PSDB",
-      "uf": "CE",
-      "email": null,
-      "foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5974.jpg",
-      "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5974"
     },
     {
       "id": "6331",
