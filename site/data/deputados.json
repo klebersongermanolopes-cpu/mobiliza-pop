@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-10-29",
+  "atualizado_em": "2026-12-18",
   "fonte": "API Dados Abertos da Câmara dos Deputados",
   "amostra": false,
   "parlamentares": [
@@ -1329,7 +1329,7 @@
     {
       "id": "220573",
       "nome": "Dorinaldo Malafaia",
-      "partido": "PDT",
+      "partido": "PT",
       "uf": "AP",
       "email": "dep.dorinaldomalafaia@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/220573.jpg",
@@ -1595,15 +1595,6 @@
       "email": "dep.euclydespettersen@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204482.jpg",
       "url": "https://www.camara.leg.br/deputados/204482"
-    },
-    {
-      "id": "74454",
-      "nome": "Eunício Oliveira",
-      "partido": "MDB",
-      "uf": "CE",
-      "email": "dep.euniciooliveira@camara.leg.br",
-      "foto": "https://www.camara.leg.br/internet/deputado/bandep/74454.jpg",
-      "url": "https://www.camara.leg.br/deputados/74454"
     },
     {
       "id": "178871",
@@ -2632,15 +2623,6 @@
       "url": "https://www.camara.leg.br/deputados/80815"
     },
     {
-      "id": "122195",
-      "nome": "Leonardo Gadelha",
-      "partido": "PODE",
-      "uf": "PB",
-      "email": "dep.leonardogadelha@camara.leg.br",
-      "foto": "https://www.camara.leg.br/internet/deputado/bandep/122195.jpg",
-      "url": "https://www.camara.leg.br/deputados/122195"
-    },
-    {
       "id": "74156",
       "nome": "Leonardo Monteiro",
       "partido": "PT",
@@ -3111,7 +3093,7 @@
     {
       "id": "204566",
       "nome": "Marreca Filho",
-      "partido": "PRD",
+      "partido": "PODE",
       "uf": "MA",
       "email": "dep.marrecafilho@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204566.jpg",
@@ -3289,6 +3271,15 @@
       "url": "https://www.camara.leg.br/deputados/160561"
     },
     {
+      "id": "238160",
+      "nome": "Moaceny Félix",
+      "partido": "MDB",
+      "uf": "CE",
+      "email": "dep.moacenyfelix@camara.leg.br",
+      "foto": "https://www.camara.leg.br/internet/deputado/bandep/238160.jpg",
+      "url": "https://www.camara.leg.br/deputados/238160"
+    },
+    {
       "id": "178997",
       "nome": "Moses Rodrigues",
       "partido": "UNIÃO",
@@ -3345,7 +3336,7 @@
     {
       "id": "220703",
       "nome": "Neto Carletto",
-      "partido": "AVANTE",
+      "partido": "PODE",
       "uf": "BA",
       "email": "dep.netocarletto@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/220703.jpg",
@@ -4034,6 +4025,15 @@
       "email": "dep.rogeriocorreia@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204480.jpg",
       "url": "https://www.camara.leg.br/deputados/204480"
+    },
+    {
+      "id": "160629",
+      "nome": "Romero Rodrigues",
+      "partido": "PODE",
+      "uf": "PB",
+      "email": "dep.romerorodrigues@camara.leg.br",
+      "foto": "https://www.camara.leg.br/internet/deputado/bandep/160629.jpg",
+      "url": "https://www.camara.leg.br/deputados/160629"
     },
     {
       "id": "204525",

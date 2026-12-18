@@ -1,32 +1,46 @@
 {
-  "atualizado_em": "2026-10-28",
+  "atualizado_em": "2026-12-18",
   "edicoes": [
     {
-      "id": "2026-10-28-exemplo",
-      "data": "2026-10-28",
-      "hora": "18h",
-      "exemplo": true,
-      "gerado_por_ia": false,
-      "manchete": "Consulta do PL da caça segue aberta e o não lidera por pouco",
+      "id": "2026-12-18-tarde",
+      "data": "2026-12-18",
+      "hora": "20h",
+      "exemplo": false,
+      "gerado_por_ia": true,
+      "manchete": "Fique por dentro das novidades em direitos, meio ambiente e na agenda dos próximos dias",
       "itens": [
         {
           "tipo": "alerta",
-          "titulo": "PL 3615/2019: vote na consulta",
-          "texto": "O não tem 14.388 votos contra 10.660 do sim (Senado, 28/10, 17h54). A diferença é pequena.",
+          "titulo": "Consulta pública sobre o Estatuto dos Colecionadores e Atiradores",
+          "texto": "O Senado mantém aberta a consulta pública sobre o PL 3615/2019, que trata das regras para colecionadores, atiradores e caçadores. Participe e deixe sua opinião.",
           "url": "https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=137353",
-          "fonte": "e-Cidadania"
-        },
-        {
-          "tipo": "agenda",
-          "titulo": "Posse do novo Congresso em 1º de fevereiro",
-          "texto": "Quem foi eleito em 2026 assume o mandato. É hora de saber quem representa o seu estado.",
-          "url": null,
-          "fonte": null
+          "fonte": "Senado Federal"
         },
         {
           "tipo": "noticia",
-          "titulo": "Espaço para uma notícia do dia",
-          "texto": "Quando o robô estiver ligado, aqui entram as notícias coletadas e revisadas pela equipe, sempre com link para a fonte.",
+          "titulo": "Desmatamento ilegal coloca cadeia do gado no Amazonas sob alerta",
+          "texto": "Relatórios apontam que o desmatamento ilegal na região coloca a atividade pecuária no estado do Amazonas sob forte alerta de órgãos de fiscalização.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0JmbjhLTk5hX1Z0MXZ6SDVmRzRIS3p6R2JtOU1XTDNEdHh4ZV9kaXpOYldoZFBNU2FRQktaSWdOOWpuUFROMV9SdGR2OFNUaUZKcHZWZ09yTndYV0RjaEhzNmNLTTNUeW5pdEp2Z1BUdUJZdWFGZ1Z0ZnNvZElIN0FZZHJzdUQ4cXZNZjItU2VyTFFOTnZVbDFBcjZpcGVockE?oc=5",
+          "fonte": "BNC Amazonas"
+        },
+        {
+          "tipo": "noticia",
+          "titulo": "Partidos pedem ao TRE-MG a cassação de deputado por desinformação",
+          "texto": "Partidos políticos protocolaram pedido de cassação no TRE-MG contra o deputado Nikolas Ferreira, acusando-o de desinformação e uso de rede paralela de perfis.",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lVEpmUE9FdUdUdndMVUNfT25jU1VvenpzV1RlRTE5bE11Wm9MYmNSNHhqT0JFel8zbTBuRXh2UkJoaXhHWGhYUzVBUFlwRndTVExtR2tiMGR2Yk56Tm1kcTJUeDVrZ0NEMUhtVHlXbkZ0Z1A5aXhBUk5RZDItTTg?oc=5",
+          "fonte": "ICL Notícias"
+        },
+        {
+          "tipo": "agenda",
+          "titulo": "Consulta pública do PL 3615/2019 está aberta no Senado",
+          "texto": "Você pode acessar a página do Senado Federal e registrar seu voto na consulta pública sobre o projeto de armas e colecionadores.",
+          "url": "https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=137353",
+          "fonte": "Senado Federal"
+        },
+        {
+          "tipo": "agenda",
+          "titulo": "Posse do novo Congresso marcada para fevereiro",
+          "texto": "A data oficial para a posse dos novos parlamentares no Congresso Nacional está agendada para o dia 1 de fevereiro de 2027.",
           "url": null,
           "fonte": null
         }
