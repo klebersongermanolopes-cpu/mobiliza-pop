@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-10-29",
+  "atualizado_em": "2026-12-26",
   "fonte": "API Dados Abertos da Câmara dos Deputados",
   "amostra": false,
   "parlamentares": [
@@ -1329,7 +1329,7 @@
     {
       "id": "220573",
       "nome": "Dorinaldo Malafaia",
-      "partido": "PDT",
+      "partido": "PT",
       "uf": "AP",
       "email": "dep.dorinaldomalafaia@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/220573.jpg",
@@ -1595,15 +1595,6 @@
       "email": "dep.euclydespettersen@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204482.jpg",
       "url": "https://www.camara.leg.br/deputados/204482"
-    },
-    {
-      "id": "74454",
-      "nome": "Eunício Oliveira",
-      "partido": "MDB",
-      "uf": "CE",
-      "email": "dep.euniciooliveira@camara.leg.br",
-      "foto": "https://www.camara.leg.br/internet/deputado/bandep/74454.jpg",
-      "url": "https://www.camara.leg.br/deputados/74454"
     },
     {
       "id": "178871",
@@ -1912,6 +1903,15 @@
       "url": "https://www.camara.leg.br/deputados/204394"
     },
     {
+      "id": "74383",
+      "nome": "Giacobo",
+      "partido": "PSD",
+      "uf": "PR",
+      "email": "dep.giacobo@camara.leg.br",
+      "foto": "https://www.camara.leg.br/internet/deputado/bandep/74383.jpg",
+      "url": "https://www.camara.leg.br/deputados/74383"
+    },
+    {
       "id": "204491",
       "nome": "Gilberto Abramo",
       "partido": "REPUBLICANOS",
@@ -2191,15 +2191,6 @@
       "url": "https://www.camara.leg.br/deputados/204436"
     },
     {
-      "id": "225846",
-      "nome": "Itamar Paim",
-      "partido": "PL",
-      "uf": "PR",
-      "email": "dep.itamarpaim@camara.leg.br",
-      "foto": "https://www.camara.leg.br/internet/deputado/bandep/225846.jpg",
-      "url": "https://www.camara.leg.br/deputados/225846"
-    },
-    {
       "id": "220696",
       "nome": "Ivoneide Caetano",
       "partido": "PT",
@@ -2418,7 +2409,7 @@
     {
       "id": "220578",
       "nome": "Josenildo",
-      "partido": "PDT",
+      "partido": "REPUBLICANOS",
       "uf": "AP",
       "email": "dep.josenildo@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/220578.jpg",
@@ -2630,15 +2621,6 @@
       "email": "dep.leoprates@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/80815.jpg",
       "url": "https://www.camara.leg.br/deputados/80815"
-    },
-    {
-      "id": "122195",
-      "nome": "Leonardo Gadelha",
-      "partido": "PODE",
-      "uf": "PB",
-      "email": "dep.leonardogadelha@camara.leg.br",
-      "foto": "https://www.camara.leg.br/internet/deputado/bandep/122195.jpg",
-      "url": "https://www.camara.leg.br/deputados/122195"
     },
     {
       "id": "74156",
@@ -3039,7 +3021,7 @@
     {
       "id": "220604",
       "nome": "Marcos Tavares",
-      "partido": "PDT",
+      "partido": "PODE",
       "uf": "RJ",
       "email": "dep.marcostavares@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/220604.jpg",
@@ -3111,7 +3093,7 @@
     {
       "id": "204566",
       "nome": "Marreca Filho",
-      "partido": "PRD",
+      "partido": "PODE",
       "uf": "MA",
       "email": "dep.marrecafilho@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204566.jpg",
@@ -3289,6 +3271,15 @@
       "url": "https://www.camara.leg.br/deputados/160561"
     },
     {
+      "id": "238160",
+      "nome": "Moaceny Félix",
+      "partido": "MDB",
+      "uf": "CE",
+      "email": "dep.moacenyfelix@camara.leg.br",
+      "foto": "https://www.camara.leg.br/internet/deputado/bandep/238160.jpg",
+      "url": "https://www.camara.leg.br/deputados/238160"
+    },
+    {
       "id": "178997",
       "nome": "Moses Rodrigues",
       "partido": "UNIÃO",
@@ -3345,7 +3336,7 @@
     {
       "id": "220703",
       "nome": "Neto Carletto",
-      "partido": "AVANTE",
+      "partido": "PODE",
       "uf": "BA",
       "email": "dep.netocarletto@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/220703.jpg",
@@ -3480,7 +3471,7 @@
     {
       "id": "204553",
       "nome": "Pastor Sargento Isidório",
-      "partido": "AVANTE",
+      "partido": "PODE",
       "uf": "BA",
       "email": "dep.pastorsargentoisidorio@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204553.jpg",
@@ -4034,6 +4025,15 @@
       "email": "dep.rogeriocorreia@camara.leg.br",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204480.jpg",
       "url": "https://www.camara.leg.br/deputados/204480"
+    },
+    {
+      "id": "160629",
+      "nome": "Romero Rodrigues",
+      "partido": "PODE",
+      "uf": "PB",
+      "email": "dep.romerorodrigues@camara.leg.br",
+      "foto": "https://www.camara.leg.br/internet/deputado/bandep/160629.jpg",
+      "url": "https://www.camara.leg.br/deputados/160629"
     },
     {
       "id": "204525",
