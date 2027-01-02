@@ -1,32 +1,32 @@
 {
-  "atualizado_em": "2026-10-28",
+  "atualizado_em": "2027-01-01",
   "edicoes": [
     {
-      "id": "2026-10-28-exemplo",
-      "data": "2026-10-28",
-      "hora": "18h",
-      "exemplo": true,
-      "gerado_por_ia": false,
-      "manchete": "Consulta do PL da caça segue aberta e o não lidera por pouco",
+      "id": "2027-01-01-tarde",
+      "data": "2027-01-01",
+      "hora": "22h",
+      "exemplo": false,
+      "gerado_por_ia": true,
+      "manchete": "Boletim Mobiliza Pop destaca consulta sobre estatuto de armas e debates pelo país",
       "itens": [
         {
           "tipo": "alerta",
-          "titulo": "PL 3615/2019: vote na consulta",
-          "texto": "O não tem 14.388 votos contra 10.660 do sim (Senado, 28/10, 17h54). A diferença é pequena.",
+          "titulo": "Consulta pública aberta sobre o PL 3615/2019",
+          "texto": "O projeto que trata do Estatuto dos Colecionadores, Atiradores e Caçadores está com votação aberta na consulta pública do Senado.",
           "url": "https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=137353",
-          "fonte": "e-Cidadania"
-        },
-        {
-          "tipo": "agenda",
-          "titulo": "Posse do novo Congresso em 1º de fevereiro",
-          "texto": "Quem foi eleito em 2026 assume o mandato. É hora de saber quem representa o seu estado.",
-          "url": null,
-          "fonte": null
+          "fonte": "Senado Federal"
         },
         {
           "tipo": "noticia",
-          "titulo": "Espaço para uma notícia do dia",
-          "texto": "Quando o robô estiver ligado, aqui entram as notícias coletadas e revisadas pela equipe, sempre com link para a fonte.",
+          "titulo": "TJ-SP condena empresa por pulverização de agrotóxico",
+          "texto": "A Justiça de São Paulo condenou uma empresa após a constatação de pulverização de agrotóxico em lavoura vizinha.",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb0wtRDZCVlZlM1dxQzZqX0dndldmaHdOVEcwZUtEYnlSNXN3R0JXWW9xRE8wU3lQRE5LeGwzN3gxcHdrRTBjbEx2ZWdGOHEyR1RycUVBd2dqd2h4SURwNHV4V1NzNU5OUWszZnJYeWRJVnBpbm1ib3RMUWVfMGhpdzF0LS12eVZxdWVnYXNScVhuVlNRcUgzSmIzM2dMRlh1OS1B?oc=5",
+          "fonte": "Consultor Jurídico"
+        },
+        {
+          "tipo": "agenda",
+          "titulo": "Posse do novo Congresso marcada para fevereiro",
+          "texto": "A cerimônia de posse dos parlamentares que comporão o novo Congresso Nacional está agendada para o dia 1 de fevereiro de 2027.",
           "url": null,
           "fonte": null
         }
